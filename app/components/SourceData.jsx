@@ -27,7 +27,7 @@ export default function SourceData() {
     };
     if (!visible) return null;
     return (
-        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 p-4">
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 p-4 hidden">
             <div className="w-full max-w-2xl max-h-[90vh] overflow-hidden rounded-2xl bg-white shadow-2xl">
 
                 <div className="bg-amber-50 px-6 py-5 text-center">
